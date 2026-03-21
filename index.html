@@ -48,6 +48,10 @@
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
         What is Responsible Tourism?
       </a>
+      <a href="#journey" class="btn btn--ghost">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="3" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/><path d="M8 15h.01"/><path d="M16 15h.01"/></svg>
+        Getting There from Dalmine
+      </a>
       <a href="#itinerary" class="btn btn--ghost">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
         View Itinerary
@@ -110,6 +114,46 @@
   </div>
 </section>
  
+<!-- ════════════════════ JOURNEY FROM DALMINE ════════════════════ -->
+<section id="journey">
+  <div class="container--md">
+    <div class="section-header fade-in">
+      <div class="tag" style="color:var(--aurora)">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="3" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/><path d="M8 15h.01"/><path d="M16 15h.01"/></svg>
+        The Journey
+      </div>
+      <h2 class="section-title">From Dalmine to Finland — sustainably</h2>
+      <p class="section-body">Departing from Dalmine (BG), Italy. The most sustainable route combines train and a direct flight from Milan Malpensa, minimising environmental impact from the very first step.</p>
+    </div>
+
+    <div class="journey-tabs fade-in" id="journey-tabs">
+      <button class="journey-tab active" onclick="switchJourney('outbound', this)">🛫 Outbound</button>
+      <button class="journey-tab" onclick="switchJourney('return', this)">🛬 Return</button>
+    </div>
+
+    <div class="journey-timeline" id="journey-outbound">
+      <div class="journey-co2">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        <span>Estimated CO₂ footprint: <strong>~180 kg CO₂/person</strong> (economy class flight) · Offset with certified Finnish reforestation programmes</span>
+      </div>
+      <div id="outbound-steps"></div>
+    </div>
+
+    <div class="journey-timeline hidden" id="journey-return">
+      <div class="journey-co2">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        <span>Same route in reverse — identical CO₂ footprint. Consider offsetting both flights in a single transaction.</span>
+      </div>
+      <div id="return-steps"></div>
+    </div>
+
+    <div class="journey-total-cost fade-in">
+      <h3>💶 Trip Cost Summary</h3>
+      <div id="cost-breakdown"></div>
+    </div>
+  </div>
+</section>
+
 <!-- ════════════════════ ITINERARY ════════════════════ -->
 <section id="itinerary">
   <div class="container--md">
@@ -197,6 +241,8 @@
     <p class="quote">"Responsible tourism is not about guilt — it's about joy. The joy of knowing that your journey leaves the world a little better than you found it."</p>
     <div class="footer-divider"></div>
     <div class="footer-links">
+      <a href="#journey">Getting There from Dalmine</a>
+      <span>·</span>
       <a href="#responsible-tourism">What is Responsible Tourism?</a>
       <span>·</span>
       <a href="#finland-facts">Finland at a Glance</a>

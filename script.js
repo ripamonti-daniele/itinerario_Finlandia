@@ -3,7 +3,7 @@
 ═══════════════════════════════════════ */
 const itinerary = [
   {
-    day: 1, title: "Arrival in Helsinki", location: "Helsinki",
+    day: 1, title: "Arrival in Helsinki", location: "Helsinki", image: "https://c1.wallpaperflare.com/preview/382/764/980/helsinki-cathedral-cathedral-church-helsinki-finland-architecture.jpg",
     theme: "Urban Sustainability", heroEmoji: "🏙️",
     summary: "Begin your journey in one of the world's most sustainable cities — exploring green architecture, local food, and Helsinki's path to carbon neutrality by 2030.",
     responsibleFocus: "Helsinki targets carbon neutrality by 2030, runs on 100% renewable electricity, and has 200+ km of cycling paths. Taking public transit from the airport starts your trip with zero emissions.",
@@ -13,10 +13,11 @@ const itinerary = [
       { time:"Evening", title:"Zero-Waste Farm-to-Table Dining", description:"Dine at Restaurant Nolla (Finland's first zero-waste restaurant) or Grön — hyper-local, seasonal Nordic cuisine sourced within 200 km.", ecoTip:"Nolla composts all food waste, uses zero single-use plastics, and makes its own cleaning products. The future of dining, today." }
     ],
     stayTip: "Choose hotels with the Nordic Swan Ecolabel or Green Key — Finland has 80+ certified properties.",
-    mealTip: "Try Finnish rye bread and seasonal berries from the Old Market Hall — food miles: nearly zero."
+    mealTip: "Try Finnish rye bread and seasonal berries from the Old Market Hall — food miles: nearly zero.",
+    pricing: { stay: "€70–120/night", activities: "Ring Rail Line €4.10 · Design District shopping: free", transport: "Airport train: €4.10" }
   },
   {
-    day: 2, title: "Helsinki's Green Side", location: "Helsinki & Suomenlinna",
+    day: 2, title: "Helsinki's Green Side", location: "Helsinki & Suomenlinna", image: "https://whc.unesco.org/uploads/thumbs/site_0583_0004-1200-630-20151104174432.jpg",
     theme: "Heritage Preservation & Cultural Tourism", heroEmoji: "🌿",
     summary: "Discover Helsinki's UNESCO heritage sites and urban nature. Experience Finnish sauna culture and how Finland preserves its landmarks sustainably.",
     responsibleFocus: "Suomenlinna is a model for sustainable heritage management: renewable-powered, car-free, and run by a foundation that reinvests all revenue into preservation.",
@@ -26,10 +27,11 @@ const itinerary = [
       { time:"Evening", title:"Community-Led Kallio Walking Tour", description:"Explore the vibrant Kallio district via a community-led tour — independent cafés, street art, and local stories about how Helsinki's neighborhoods protect their identity.", ecoTip:"Choose community-led tours: 100% of the money stays in the neighborhood. Walk or use Helsinki's city bikes (April–October)." }
     ],
     stayTip: "Stay in Helsinki — minimizing hotel changes reduces your environmental footprint.",
-    mealTip: "Try kalakukko (fish-filled bread) from a local bakery — a traditional recipe passed down for centuries."
+    mealTip: "Try kalakukko (fish-filled bread) from a local bakery — a traditional recipe passed down for centuries.",
+    pricing: { stay: "€70–120/night", activities: "Suomenlinna ferry+entry €5 · Löyly sauna €25 · Kallio tour €12–20", transport: "City bikes: free (Apr–Oct)" }
   },
   {
-    day: 3, title: "Journey to Lakeland", location: "Tampere & Lakeland Region",
+    day: 3, title: "Journey to Lakeland", location: "Tampere & Lakeland Region", image: "https://www.greatdays.co.uk/wp-content/uploads/2021/01/Finland-Kelvenne-%C2%A9-VisitLahti-e1611141298281-526x350.jpg",
     theme: "Slow Travel & Supporting Local Communities", heroEmoji: "🚂",
     summary: "Travel by train — Finland's greenest transport — to the Lakeland region. Connect with local communities and see how tourism can directly benefit small towns.",
     responsibleFocus: "Slow travel is the heart of responsible tourism. Taking the train cuts your carbon footprint by 90% vs. flying, and spending time in Tampere spreads tourism revenue to communities that need it most.",
@@ -39,10 +41,11 @@ const itinerary = [
       { time:"Evening", title:"Eat Local at Tampere Market Hall", description:"Dine at Kauppahalli (est. 1901). Sample mustamakkara (black sausage) and fresh lake fish caught that morning by local fishermen.", ecoTip:"Market halls are original farm-to-table: direct from vendor to you, no middlemen, minimal packaging. Every euro supports a local family." }
     ],
     stayTip: "Stay at a locally-owned guesthouse — for every €100 spent locally, €73 stays in the community vs. €14 at a chain hotel.",
-    mealTip: "Tampere is famous for mustamakkara — try it with lingonberry jam from a market vendor!"
+    mealTip: "Tampere is famous for mustamakkara — try it with lingonberry jam from a market vendor!",
+    pricing: { stay: "€50–80/night (local guesthouse)", activities: "Rajaportti sauna €8 · Pispala tour: free", transport: "VR train Helsinki–Tampere: €15–30" }
   },
   {
-    day: 4, title: "Into the Wilderness", location: "Helvetinjärvi National Park",
+    day: 4, title: "Into the Wilderness", location: "Helvetinjärvi National Park", image: "https://www.lisasnotebook.com/wp-content/uploads/2026/01/728_finland-helsinki-and-lapland.jpg",
     theme: "Everyman's Rights & Leave No Trace", heroEmoji: "🌲",
     summary: "Venture into pristine wilderness and learn about 'Jokamiehenoikeus' (Everyman's Rights) — Finland's freedom-to-roam law that grants nature access to all, with responsibility.",
     responsibleFocus: "Finland's Everyman's Rights are a global model for responsible outdoor access. You may hike, camp, and pick berries anywhere — but with the duty to respect the environment, wildlife, and landowners.",
@@ -52,10 +55,11 @@ const itinerary = [
       { time:"Evening", title:"Sustainable Foraging & Campfire Cooking", description:"Under Everyman's Rights, pick wild berries and mushrooms (in season). Forage your dinner and cook over a designated fire pit — nature's zero-carbon, zero-packaging pantry.", ecoTip:"Use only designated fire spots and fallen wood. Extinguish fully. Finland loses 1,000 ha of forest to wildfires annually." }
     ],
     stayTip: "Stay in a free lean-to shelter (laavu) or eco-cabin — minimal footprint, maximum immersion in nature.",
-    mealTip: "Forage wild blueberries, lingonberries, and chanterelle mushrooms (seasonal). Zero food miles — the most sustainable meal possible."
+    mealTip: "Forage wild blueberries, lingonberries, and chanterelle mushrooms (seasonal). Zero food miles — the most sustainable meal possible.",
+    pricing: { stay: "Laavu shelter: free · Eco-cabin €40–70/night", activities: "Park entry: free · Foraging: free", transport: "EV share Tampere–Helvetinjärvi: ~€20–30" }
   },
   {
-    day: 5, title: "Saimaa Lakeland", location: "Savonlinna & Lake Saimaa",
+    day: 5, title: "Saimaa Lakeland", location: "Savonlinna & Lake Saimaa", image: "https://fishinginfinland.fi/wp-content/uploads/2024/06/Oravi-scaled.jpg",
     theme: "Wildlife Conservation & Biodiversity", heroEmoji: "🦭",
     summary: "Travel to Lake Saimaa, home to the critically endangered Saimaa ringed seal. See how responsible tourism directly funds conservation and protects vulnerable species.",
     responsibleFocus: "Only 430 Saimaa ringed seals remain. Tour operators follow strict guidelines — no motorboats near seal rocks, no approaching nesting areas — and a share of kayaking fees goes to WWF Finland's conservation program.",
@@ -65,10 +69,11 @@ const itinerary = [
       { time:"Evening", title:"Lakeside Smoke Sauna & Local Stories", description:"Experience an authentic smoke sauna (savusauna) at a lakeside lodge — unchanged for 1,000 years. Hear local stories about life alongside the seals.", ecoTip:"Smoke saunas use only sustainably harvested birch wood — no electricity, carbon-neutral, a living example of traditional ecological knowledge." }
     ],
     stayTip: "Choose lodges that donate to the Saimaa Seal LIFE project — your stay funds conservation directly.",
-    mealTip: "Try muikku (vendace) — a sustainable lake fish caught by local fishermen using traditional nets, a Saimaa specialty."
+    mealTip: "Try muikku (vendace) — a sustainable lake fish caught by local fishermen using traditional nets, a Saimaa specialty.",
+    pricing: { stay: "€60–100/night (lodge with WWF donation)", activities: "Olavinlinna Castle €14 · Kayak tour €55 · Smoke sauna: included in lodge", transport: "Train Tampere–Savonlinna: ~€20–35" }
   },
   {
-    day: 6, title: "Arctic Lapland", location: "Rovaniemi & Surroundings",
+    day: 6, title: "Arctic Lapland", location: "Rovaniemi & Surroundings", image: "https://www.adventureworld.com/media/3rpnpvnq/finland-lapland-person-dressed-as-santa-looking-at-the-northern-lights.jpg?center=0.9022556390977443%2C0.5288220551378446&format=webp&mode=crop&width=1200&height=1200&quality=80",
     theme: "Indigenous Rights & Ethical Animal Tourism", heroEmoji: "🦌",
     summary: "Travel to Lapland and learn about the Sámi people — Europe's only recognized indigenous group. Discover what ethical cultural tourism really means.",
     responsibleFocus: "The Sámi have lived in the Arctic for 10,000+ years. Responsible tourism means engaging with their culture only on their terms: through Sámi-owned businesses, with Sámi guides, without treating traditions as entertainment.",
@@ -78,10 +83,11 @@ const itinerary = [
       { time:"Evening", title:"Climate Change in the Arctic — Arktikum Museum", description:"Explore the Arktikum science museum — Arctic ecosystems, Lapland's cultural history, and the impact of climate change. The Arctic is warming 4× faster than the global average.", ecoTip:"The Arctic has warmed 3°C in 50 years. Permafrost thaw, retreating ice, and disrupted reindeer migrations are already visible." }
     ],
     stayTip: "Choose an eco-lodge built from local timber, heated with ground-source heat pumps, and powered by renewables.",
-    mealTip: "Try poronkäristys (sautéed reindeer) — reindeer herding is among the world's most sustainable forms of animal husbandry."
+    mealTip: "Try poronkäristys (sautéed reindeer) — reindeer herding is among the world's most sustainable forms of animal husbandry.",
+    pricing: { stay: "€80–130/night (eco-lodge with renewable energy)", activities: "Sámi reindeer farm: €35–50 · Arktikum Museum €15", transport: "Night train Helsinki–Rovaniemi (Santa Claus Express): €30–60" }
   },
   {
-    day: 7, title: "Arctic Nature & Farewell", location: "Oulanka National Park / Rovaniemi",
+    day: 7, title: "Arctic Nature & Farewell", location: "Oulanka National Park / Rovaniemi", image: "https://santaclausvillage.info/wp-content/uploads/2023/06/hero-winter-1280x688.jpg",
     theme: "Reflection & Personal Commitment", heroEmoji: "✨",
     summary: "Spend your final day in Finland's Arctic wilderness. Reflect on your journey, understand your personal travel footprint, and commit to carrying responsible travel principles forward.",
     responsibleFocus: "Responsible tourism doesn't end when you go home. Today is about reflecting on slow travel, Leave No Trace, local support, indigenous respect, and wildlife protection — and taking that mindset into every future trip.",
@@ -91,7 +97,8 @@ const itinerary = [
       { time:"Evening", title:"Northern Lights, Reflection & The Pledge", description:"Search for the Northern Lights away from light pollution (Sep–Mar). Reflect on the Finnish concept of 'kestävä kehitys' (sustainable development) and write your personal Responsible Traveler Pledge.", ecoTip:"Calculate your trip's carbon footprint and offset via certified programs funding Finnish peatland restoration or boreal forest protection." }
     ],
     stayTip: "For your last night, choose accommodation that gives back — many Lapland lodges fund Arctic conservation research.",
-    mealTip: "Farewell dinner: Arctic char, cloudberries, and birch sap juice, all sourced within 50 km. A perfect zero-impact final meal."
+    mealTip: "Farewell dinner: Arctic char, cloudberries, and birch sap juice, all sourced within 50 km. A perfect zero-impact final meal.",
+    pricing: { stay: "€80–130/night (lodge with Arctic conservation programme)", activities: "Oulanka National Park: free · Husky farm €60 · Northern Lights: free in nature", transport: "Local transfer Rovaniemi: €10–15" }
   }
 ];
 
@@ -145,6 +152,84 @@ const pledgeItems = [
 ];
 
 /* ═══════════════════════════════════════
+   JOURNEY DATA (Dalmine → Finland)
+═══════════════════════════════════════ */
+const journeyOutbound = [
+  {
+    icon: "train",
+    mode: "Train",
+    label: "Dalmine → Milan Malpensa",
+    detail: "Trenord train from Dalmine-Costa station (S8/regional line) to Milano Centrale, then Malpensa Express to the airport. Alternatively, ARRIVA direct bus from Bergamo.",
+    duration: "~1h 30min",
+    cost: "€8–12",
+    eco: "Public transport: no extra emissions compared to a private car. Estimated saving: ~4 kg CO₂ vs. driving and parking.",
+    time: "05:30 · Dalmine"
+  },
+  {
+    icon: "plane",
+    mode: "Flight",
+    label: "Milan Malpensa (MXP) → Helsinki Vantaa (HEL)",
+    detail: "Direct flight with Finnair or easyJet from MXP to HEL. Duration: ~3h 10min. Choose economy class (lower footprint per passenger) and avoid business class.",
+    duration: "~3h 10min",
+    cost: "€80–180 return per person",
+    eco: "The flight is the only high-impact leg of the journey. Choose airlines that offer certified carbon offsetting (e.g. Finnair Carbon Offset). Avoid connecting flights.",
+    time: "08:00 · MXP"
+  },
+  {
+    icon: "train",
+    mode: "Urban Rail",
+    label: "Helsinki-Vantaa Airport → Helsinki City Centre",
+    detail: "Ring Rail Line: direct from the airport to Helsinki Central Station. 100% renewable electricity.",
+    duration: "~30min",
+    cost: "€4.10",
+    eco: "Near-zero emissions. Saving vs. taxi: ~12 kg CO₂ and ~€40.",
+    time: "13:00 · HEL Airport"
+  }
+];
+
+const journeyReturn = [
+  {
+    icon: "train",
+    mode: "Urban Rail",
+    label: "Helsinki City Centre → Helsinki-Vantaa Airport",
+    detail: "Ring Rail Line: from Helsinki Central Station to the airport. Allow at least 2 hours before your flight for security checks.",
+    duration: "~30min",
+    cost: "€4.10",
+    eco: "Same route as the outbound journey — maximum efficiency, zero emissions.",
+    time: "09:00 · Helsinki Central"
+  },
+  {
+    icon: "plane",
+    mode: "Flight",
+    label: "Helsinki Vantaa (HEL) → Milan Malpensa (MXP)",
+    detail: "Direct return flight with Finnair or easyJet. Remember to offset your emissions once back home.",
+    duration: "~3h 10min",
+    cost: "included in return ticket",
+    eco: "Before departing: offset your emissions via Gold Standard or Atmosfair. Estimated offset cost: €15–25 per person.",
+    time: "11:30 · HEL"
+  },
+  {
+    icon: "train",
+    mode: "Train",
+    label: "Milan Malpensa → Dalmine",
+    detail: "Malpensa Express to Milano Centrale, then Trenord train to Dalmine-Costa. Alternatively, ARRIVA direct bus to Bergamo.",
+    duration: "~1h 30min",
+    cost: "€8–12",
+    eco: "Close the loop: same sustainable transport as the outbound journey. Welcome home!",
+    time: "16:00 · MXP"
+  }
+];
+
+const costBreakdown = [
+  { category: "✈️ Return flight (per person)", min: 80, max: 180, note: "MXP–HEL direct, economy. Average price: ~€130." },
+  { category: "🚂 Train Italy (return, per person)", min: 16, max: 24, note: "Dalmine–MXP outbound + return. Includes Malpensa Express." },
+  { category: "🏨 Accommodation (7 nights, eco-certified)", min: 350, max: 700, note: "Average €50–100/night at Nordic Swan hotels or local guesthouses." },
+  { category: "🎟️ Visits & Activities", min: 120, max: 220, note: "Suomenlinna €5 · Löyly sauna €25 · Saimaa kayak €55 · Arktikum €15 · Husky farm €60 · guided tours ~€60." },
+  { category: "🌿 CO₂ offset (return flight)", min: 15, max: 30, note: "Certified Gold Standard or Atmosfair programmes." },
+  { category: "🚌 Local transport in Finland", min: 60, max: 120, note: "VR intercity trains + local buses + park transfers. Weekly pass recommended." },
+];
+
+/* ═══════════════════════════════════════
    SVG ICONS (inline helpers)
 ═══════════════════════════════════════ */
 const icons = {
@@ -176,6 +261,8 @@ const icons = {
   leafSeason: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
   snowflake: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="2" x2="22" y1="12" y2="12"/><line x1="12" x2="12" y1="2" y2="22"/><path d="m20 16-4-4 4-4"/><path d="m4 8 4 4-4 4"/><path d="m16 4-4 4-4-4"/><path d="m8 20 4-4 4 4"/></svg>`,
   moon: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`,
+  plane: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21 4 19 4c-1 0-1.5.5-3.5 2.5L11 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>`,
+  euro: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12"/><path d="M4 14h9"/><path d="M19 6a7.7 7.7 0 0 0-5.2-2A7.9 7.9 0 0 0 6 12c0 4.4 3.5 8 7.8 8 2 0 3.8-.8 5.2-2"/></svg>`,
   // nature
   tree: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3A1 1 0 0 1 15.2 9H15l3 3.3a1 1 0 0 1-.7 1.7H17z"/></svg>`,
   droplets: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg>`,
@@ -302,6 +389,7 @@ const icons = {
 
     wrapper.innerHTML = `
       <button class="day-card__header" onclick="toggleDay(this)">
+        ${day.image ? `<div class="day-card__img"><img src="${day.image}" alt="${day.title}" loading="lazy"></div>` : ''}
         <div class="day-card__emoji">${day.heroEmoji}</div>
         <div class="day-card__meta">
           <div class="day-card__badges">
@@ -328,6 +416,14 @@ const icons = {
               <p>${day.mealTip}</p>
             </div>
           </div>
+          ${day.pricing ? `<div class="day-pricing">
+            <div class="day-pricing__title">${icons.euro}Estimated costs for this day</div>
+            <div class="day-pricing__grid">
+              <div class="day-pricing__item"><span class="day-pricing__label">🏨 Accommodation</span><span class="day-pricing__val">${day.pricing.stay}</span></div>
+              <div class="day-pricing__item"><span class="day-pricing__label">🎟️ Activities</span><span class="day-pricing__val">${day.pricing.activities}</span></div>
+              <div class="day-pricing__item"><span class="day-pricing__label">🚂 Transport</span><span class="day-pricing__val">${day.pricing.transport}</span></div>
+            </div>
+          </div>` : ''}
         </div>
       </div>`;
     listEl.appendChild(wrapper);
@@ -418,6 +514,67 @@ function toggleDay(btn) {
     document.getElementById('pledge-complete').classList.toggle('show', count === pledgeItems.length);
   }
 })();
+
+/* ═══════════════════════════════════════
+   BUILD JOURNEY
+═══════════════════════════════════════ */
+(function buildJourney() {
+  function renderSteps(steps, containerId) {
+    const el = document.getElementById(containerId);
+    if (!el) return;
+    steps.forEach((step, i) => {
+      const div = document.createElement('div');
+      div.className = 'journey-step fade-in';
+      div.style.transitionDelay = `${i * 100}ms`;
+      div.innerHTML = `
+        <div class="journey-step__icon">${icons[step.icon] || icons.train}</div>
+        <div class="journey-step__content">
+          <div class="journey-step__time">${step.time}</div>
+          <div class="journey-step__mode">${step.mode}</div>
+          <h4 class="journey-step__label">${step.label}</h4>
+          <p class="journey-step__detail">${step.detail}</p>
+          <div class="journey-step__meta">
+            <span class="journey-step__duration">⏱ ${step.duration}</span>
+            <span class="journey-step__cost">💶 ${step.cost}</span>
+          </div>
+          <div class="journey-step__eco">${icons.leaf}<span>${step.eco}</span></div>
+        </div>`;
+      el.appendChild(div);
+    });
+  }
+
+  renderSteps(journeyOutbound, 'outbound-steps');
+  renderSteps(journeyReturn, 'return-steps');
+
+  // Cost breakdown
+  const costEl = document.getElementById('cost-breakdown');
+  if (costEl) {
+    let totalMin = 0, totalMax = 0;
+    costBreakdown.forEach(item => {
+      totalMin += item.min;
+      totalMax += item.max;
+      const div = document.createElement('div');
+      div.className = 'cost-row fade-in';
+      div.innerHTML = `
+        <div class="cost-row__label">${item.category}</div>
+        <div class="cost-row__range">€${item.min}–${item.max}</div>
+        <div class="cost-row__note">${item.note}</div>
+        <div class="cost-row__bar"><div class="cost-row__bar-fill" style="width:${(item.max/800)*100}%"></div></div>`;
+      costEl.appendChild(div);
+    });
+    const totalDiv = document.createElement('div');
+    totalDiv.className = 'cost-total';
+    totalDiv.innerHTML = `<span>💰 Estimated total per person</span><span class="cost-total__val">€${totalMin}–${totalMax}</span>`;
+    costEl.appendChild(totalDiv);
+  }
+})();
+
+window.switchJourney = function(dir, btn) {
+  document.getElementById('journey-outbound').classList.toggle('hidden', dir !== 'outbound');
+  document.getElementById('journey-return').classList.toggle('hidden', dir !== 'return');
+  document.querySelectorAll('.journey-tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+};
 
 /* ═══════════════════════════════════════
    SCROLL ANIMATIONS
