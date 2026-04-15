@@ -17,7 +17,7 @@ const itinerary = [
     pricing: { stay: "€70–120/night", activities: "Ring Rail Line €4.10 · Design District shopping: free", transport: "Airport train: €4.10" }
   },
   {
-    day: 2, title: "Helsinki's Green Side", location: "Helsinki & Suomenlinna", image: "https://whc.unesco.org/uploads/thumbs/site_0583_0004-1200-630-20151104174432.jpg",
+    day: 2, title: "Helsinki's Green Side", location: "Helsinki & Suomenlinna", image: "https://scwcontent.affino.com/AcuCustom/Sitename/DAM/019/Aerial_Helsinki_greenery.jpg",
     theme: "Heritage Preservation & Cultural Tourism", heroEmoji: "🌿",
     summary: "Discover Helsinki's UNESCO heritage sites and urban nature. Experience Finnish sauna culture and how Finland preserves its landmarks sustainably.",
     responsibleFocus: "Suomenlinna is a model for sustainable heritage management: renewable-powered, car-free, and run by a foundation that reinvests all revenue into preservation.",
